@@ -1,9 +1,9 @@
 /*
-  Pop-up voor de configurators op toppy.nl (stavenafdekking, winterzeil, winternet, lamellendek). Versie 2026-10-27.
+  Pop-up voor de configurators op toppy.nl (stavenafdekking, winterzeil, winternet, lamellendek, zomerzeil). Versie 2026-11-23.
   Gebruik: zet in het hero-blok één regel
     <script src="https://ries-h.github.io/toppy-configurators/popup.js" defer></script>
   Elke link naar een configurator in https://ries-h.github.io/toppy-configurators/
-  (stavenafdekking.html, winterzeil.html, winternet.html, lamellendek.html) opent dan als venster over de pagina.
+  (stavenafdekking.html, winterzeil.html, winternet.html, lamellendek.html, zomerzeil.html) opent dan als venster over de pagina.
   Knoppen met data-open-offerte / data-open-configurator openen de stavenafdekking.
   Zonder dit script (of zonder JavaScript) opent dezelfde link de configurator als losse pagina.
   Sluiten: kruisje in de configurator, Esc, of naast het venster klikken.
@@ -24,7 +24,8 @@
         'stavenafdekking.html': ['Stel je stavenafdekking samen', 'toppy-staven-configurator', 'staven_configurator'],
         'winterzeil.html': ['Stel je winterzeil samen', 'toppy-winter-configurator', 'winter_configurator'],
         'winternet.html': ['Stel je winternet samen', 'toppy-winternet-configurator', 'winternet_configurator'],
-        'lamellendek.html': ['Stel je lamellendek samen', 'toppy-lamellen-configurator', 'lamellen_configurator']
+        'lamellendek.html': ['Stel je lamellendek samen', 'toppy-lamellen-configurator', 'lamellen_configurator'],
+        'zomerzeil.html': ['Stel je zomerzeil samen', 'toppy-zomer-configurator', 'zomer_configurator']
     };
     /* bedankpagina op het domein van de klant: toppy.be als de pop-up op toppy.be staat
        of als de klant in de configurator België kiest (lamellendek), anders toppy.nl */

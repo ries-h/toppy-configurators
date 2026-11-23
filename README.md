@@ -13,6 +13,10 @@ Losse configuratorpagina's voor toppy.nl, gehost via GitHub Pages.
   maten, oprollen, installatie, gegevens). Vervangt het invulscherm van JotForm "Aanvraag formulier
   lamellen" (223043516146347) en stuurt de aanvraag naar JotForm "Offerte aanvragen lamellendek"
   (262993449548375), elk gegeven in een eigen verborgen veld (incl. Herkomst). Foto's in `lamellendek/`.
+- `zomerzeil.html`: configurator zomerzeil (noppenfolie) op maat (vorm en maten met live tekening,
+  noppenfolie, omzoming met foto's per folie, oproller ja/nee, gegevens). Rekent zoals configurator 985
+  op toppy.nl (geen overspan, min. 10 m², + € 50). Stuurt naar het winterzeil-JotForm (262983013798368)
+  met product "Zomerzeil op maat". Alle foto's zitten in het bestand zelf; `?demo=1` verstuurt niets.
 - `popup.js`: opent alle configurators als venster over een toppy.nl-pagina.
 - `stavenafdekking.html`: configurator stavenafdekking (uitvoering, vorm en maten,
   kleur, oprollen, gegevens). Rekent een prijsindicatie zoals de configurator op
@@ -27,7 +31,8 @@ Op toppy.nl (pop-up over de pagina): zet in het hero-blok één regel
 en laat de knop linken naar `https://ries-h.github.io/toppy-configurators/stavenafdekking.html`
 of `https://ries-h.github.io/toppy-configurators/winterzeil.html`
 of `https://ries-h.github.io/toppy-configurators/winternet.html`
-of `https://ries-h.github.io/toppy-configurators/lamellendek.html`.
+of `https://ries-h.github.io/toppy-configurators/lamellendek.html`
+of `https://ries-h.github.io/toppy-configurators/zomerzeil.html`.
 `popup.js` vangt elke link naar die pagina (en elke knop met `data-open-offerte` of
 `data-open-configurator`) af en opent de configurator in een venster over de pagina. Zonder
 het script opent de link gewoon de losse pagina. Losse iframe kan ook:
